@@ -1,0 +1,374 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital AI Hub - Best Digital Marketing & AI Solutions">
+    <title>Digital AI Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }body {
+        background-color: #f9f9f9;
+        color: #222;
+        line-height: 1.6;
+        scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+        position: sticky;
+        top: 0;
+        background: linear-gradient(135deg, #4e54c8, #8f94fb);
+        padding: 20px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        z-index: 1000;
+    }
+
+    header h1 {
+        color: white;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: white;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: yellow;
+    }
+
+    /* Hero Section */
+    .hero {
+        background: url('https://source.unsplash.com/1600x600/?digital-marketing,technology,ai') no-repeat center/cover;
+        height: 500px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        color: white;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 45px;
+        background: rgba(0, 0, 0, 0.5);
+        padding: 10px 20px;
+        border-radius: 10px;
+    }
+
+    .hero p {
+        margin-top: 10px;
+        font-size: 20px;
+        max-width: 700px;
+    }
+
+    .btn {
+        margin-top: 20px;
+        padding: 12px 25px;
+        background: #ff5722;
+        color: white;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #e64a19;
+    }
+
+    /* Section Titles */
+    h2.section-title {
+        text-align: center;
+        font-size: 34px;
+        margin: 40px 0 20px;
+        color: #4e54c8;
+    }
+
+    /* Services Section */
+    .service-box {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 20px 50px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        border-radius: 10px;
+        text-align: center;
+        transition: transform 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    /* Blog Section */
+    .blog-section {
+        padding: 20px 50px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+    }
+
+    .blog-card {
+        background: #fff;
+        padding: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        border-radius: 10px;
+        transition: transform 0.3s;
+    }
+
+    .blog-card:hover {
+        transform: translateY(-10px);
+    }
+
+    /* Testimonials */
+    .testimonials {
+        background: #f1f1f1;
+        padding: 40px 50px;
+        text-align: center;
+    }
+
+    .testimonial {
+        background: white;
+        padding: 20px;
+        margin: 10px auto;
+        max-width: 600px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        border-radius: 10px;
+    }
+
+    /* Pricing */
+    .pricing {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 20px 50px;
+    }
+
+    .price-card {
+        background: #fff;
+        text-align: center;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .price-card h3 {
+        color: #4e54c8;
+        margin-bottom: 10px;
+    }
+
+    .price {
+        font-size: 24px;
+        color: #ff5722;
+        margin-bottom: 15px;
+    }
+
+    /* Newsletter */
+    .newsletter {
+        text-align: center;
+        padding: 40px;
+        background: linear-gradient(135deg, #8f94fb, #4e54c8);
+        color: white;
+    }
+
+    .newsletter input {
+        padding: 10px;
+        width: 300px;
+        border-radius: 6px;
+        border: none;
+        margin-right: 10px;
+    }
+
+    .newsletter button {
+        background: #ff5722;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+    }
+
+    footer a {
+        color: #ff5722;
+        text-decoration: none;
+    }
+
+    /* Scroll to Top Button */
+    #topBtn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #ff5722;
+        color: white;
+        padding: 10px 15px;
+        border-radius: 50%;
+        cursor: pointer;
+        border: none;
+        display: none;
+    }
+
+</style>
+
+</head>
+<body><!-- Header -->
+<header>
+    <h1>Digital AI Hub</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <h2>Empowering Businesses with AI & Digital Marketing</h2>
+    <p>Boost your online presence and grow your business with our cutting-edge AI-powered marketing strategies.</p>
+    <button class="btn">Get Started</button>
+</section>
+
+<!-- Services -->
+<h2 class="section-title" id="services">Our Digital Marketing Services</h2>
+<div class="service-box">
+    <div class="card">
+        <h3>SEO Optimization</h3>
+        <p>Rank higher on Google and attract more traffic with our advanced SEO techniques.</p>
+    </div>
+    <div class="card">
+        <h3>Social Media Marketing</h3>
+        <p>Grow your brand on Instagram, Facebook, and LinkedIn with targeted campaigns.</p>
+    </div>
+    <div class="card">
+        <h3>AI-Powered Ads</h3>
+        <p>Use AI-driven ad strategies to reach the right audience at the right time.</p>
+    </div>
+    <div class="card">
+        <h3>Content Marketing</h3>
+        <p>Engage your audience with high-quality, SEO-friendly blog posts and videos.</p>
+    </div>
+</div>
+
+<!-- Blog Section -->
+<h2 class="section-title" id="blog">Latest Digital Marketing Tips</h2>
+<div class="blog-section">
+    <div class="blog-card">
+        <h3>Top 5 AI Tools in Marketing</h3>
+        <p>Discover the best AI tools to boost your business growth and automate tasks.</p>
+    </div>
+    <div class="blog-card">
+        <h3>SEO Trends for 2025</h3>
+        <p>Learn the latest SEO strategies to improve your search engine rankings.</p>
+    </div>
+    <div class="blog-card">
+        <h3>Instagram Growth Hacks</h3>
+        <p>Use these tips to grow your Instagram followers and engagement organically.</p>
+    </div>
+</div>
+
+<!-- Pricing Plans -->
+<h2 class="section-title" id="pricing">Our Pricing Plans</h2>
+<div class="pricing">
+    <div class="price-card">
+        <h3>Basic</h3>
+        <p class="price">₹4,999 / month</p>
+        <p>Best for small startups and beginners.</p>
+    </div>
+    <div class="price-card">
+        <h3>Professional</h3>
+        <p class="price">₹9,999 / month</p>
+        <p>For businesses looking to scale up quickly.</p>
+    </div>
+    <div class="price-card">
+        <h3>Premium</h3>
+        <p class="price">₹14,999 / month</p>
+        <p>Full-service AI-powered digital marketing.</p>
+    </div>
+</div>
+
+<!-- Testimonials -->
+<h2 class="section-title">What Our Clients Say</h2>
+<div class="testimonials">
+    <div class="testimonial">
+        <p>“Digital AI Hub helped us grow our revenue by 150% in just 3 months!”</p>
+        <strong>- Ankit Sharma</strong>
+    </div>
+    <div class="testimonial">
+        <p>“Their AI-powered strategies gave us amazing results. Highly recommended!”</p>
+        <strong>- Neha Kapoor</strong>
+    </div>
+</div>
+
+<!-- Newsletter -->
+<section class="newsletter">
+    <h2>Subscribe to Our Newsletter</h2>
+    <input type="email" placeholder="Enter your email">
+    <button>Subscribe</button>
+</section>
+
+<!-- Contact Section -->
+<h2 class="section-title" id="contact">Contact Us</h2>
+<form style="max-width:500px;margin:auto;padding:20px;display:flex;flex-direction:column;gap:15px;">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+</form>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 Digital AI Hub | Designed by Priyanshu Bansal</p>
+    <p>Follow us on <a href="https://linkedin.com">LinkedIn</a> | <a href="https://instagram.com">Instagram</a></p>
+</footer>
+
+<!-- Scroll to Top Button -->
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'});">↑</button>
+
+<script>
+    const topBtn = document.getElementById("topBtn");
+    window.onscroll = function() {
+        if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+            topBtn.style.display = "block";
+        } else {
+            topBtn.style.display = "none";
+        }
+    }
+</script>
+
+</body>
+</html>
